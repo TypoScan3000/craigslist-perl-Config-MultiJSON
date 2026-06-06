@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-This module provides loading config JSON config files from multiple
+This module provides loading JSON config files from multiple
 sources. For full documentation, run perldoc on the command line with
 package and module names:
 
